@@ -1,0 +1,25 @@
+MEIN VORRAT – ERSTE PROTOTYP-VERSION
+
+Enthalten:
+- Eigene Lagerorte mit optionalem Foto
+- Lebensmittel mit Menge, Einheit, Lagerort, MHD und optionalem Foto
+- Suche und Filter über Lagerorte
+- Lokale Speicherung in IndexedDB
+- Backup als JSON-Datei inklusive Fotos (Base64)
+- Wiederherstellung aus einer JSON-Sicherungsdatei
+- PWA-Grundgerüst für Installation und Offline-Caching
+
+WICHTIG:
+1. Eine PWA muss über HTTPS oder localhost bereitgestellt werden. Direktes Öffnen der index.html reicht für Installation/Service Worker nicht.
+2. Diese erste Version ist ein funktionsfähiger Grundprototyp, noch keine geprüfte Store-App.
+3. Die Google Fonts-Zeile ist nur optische Ergänzung; bei Offlinebetrieb werden Systemschriften verwendet.
+4. Backup-Datei sicher außerhalb des Smartphones aufbewahren. App-Daten im Browser können bei Geräte-/Browserbereinigung verloren gehen.
+5. Die Datenbank ist lokal pro Browser/Installation. Ein Backup kann auf einem anderen Gerät importiert werden.
+
+Für den nächsten Ausbauschritt vorgesehen:
+- Lebensmittel bearbeiten und löschen
+- Bestandsmenge reduzieren/entnehmen
+- MHD-Warnungen und Sortierung
+- Foto-Kategorien und schönere Fotokarten
+- Backup-Verschlüsselung und automatische Erinnerung
+- bessere iOS-/Android-Installationshinweise

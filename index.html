@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Mein Vorrat – deine lokale Lebensmittel-Lagerverwaltung">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Mein Vorrat</title>
+</head>
+<body>
+<header class="topbar">
+  <div><div class="eyebrow">DEIN ZUHAUSE · DEINE VORRÄTE</div><h1>Mein Vorrat</h1></div>
+  <button class="icon-btn" id="backupBtn" aria-label="Backup">↥</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><span class="pill">100 % lokal gespeichert</span><h2>Alles im Blick.<br>Weniger vergessen.</h2><p>Deine Lebensmittel – übersichtlich an ihren Aufbewahrungsorten.</p></div>
+    <div class="hero-art" aria-hidden="true"><span>🥫</span><span>🥬</span><span>🍯</span></div>
+  </section>
+  <div class="section-head"><div><div class="eyebrow">ÜBERSICHT</div><h2>Deine Lagerorte</h2></div><button class="text-btn" id="addPlaceBtn">＋ Lagerort</button></div>
+  <section id="places" class="place-grid"></section>
+  <section class="all-items">
+    <div class="section-head"><div><div class="eyebrow">DEIN BESTAND</div><h2>Alle Lebensmittel</h2></div><button class="text-btn" id="addItemBtn">＋ Lebensmittel</button></div>
+    <input id="search" class="search" type="search" placeholder="Lebensmittel suchen …">
+    <div id="items" class="item-list"></div>
+  </section>
+</main>
+<nav class="bottom-nav"><button class="nav-active" data-tab="home">⌂<small>Übersicht</small></button><button data-tab="items">▤<small>Bestand</small></button><button id="navBackup">↥<small>Backup</small></button></nav>
+
+<dialog id="placeDialog">
+  <form method="dialog" id="placeForm">
+    <div class="dialog-head"><h2>Neuer Lagerort</h2><button class="close" value="cancel">×</button></div>
+    <label>Name des Lagerorts<input name="name" required maxlength="50" placeholder="z. B. Kellerregal"></label>
+    <label>Beschreibung (optional)<input name="description" maxlength="100" placeholder="z. B. linkes Regal"></label>
+    <label>Foto auswählen<input name="photo" type="file" accept="image/*" capture="environment"></label>
+    <div class="dialog-actions"><button class="secondary" value="cancel">Abbrechen</button><button class="primary" value="save">Speichern</button></div>
+  </form>
+</dialog>
+
+<dialog id="itemDialog">
+  <form method="dialog" id="itemForm">
+    <div class="dialog-head"><h2>Lebensmittel hinzufügen</h2><button class="close" value="cancel">×</button></div>
+    <label>Bezeichnung<input name="name" required maxlength="80" placeholder="z. B. passierte Tomaten"></label>
+    <div class="two-col">
+      <label>Menge<input name="quantity" type="number" min="0" step="any" value="1"></label>
+      <label>Einheit<select name="unit"><option>Stück</option><option>Packung</option><option>Glas</option><option>Dose</option><option>g</option><option>kg</option><option>ml</option><option>Liter</option></select></label>
+    </div>
+    <label>Lagerort<select name="place" required id="placeSelect"></select></label>
+    <label>Mindesthaltbarkeitsdatum<input name="bestBefore" type="date"></label>
+    <label>Foto auswählen<input name="photo" type="file" accept="image/*" capture="environment"></label>
+    <div class="dialog-actions"><button class="secondary" value="cancel">Abbrechen</button><button class="primary" value="save">Speichern</button></div>
+  </form>
+</dialog>
+
+<dialog id="backupDialog">
+  <form method="dialog">
+    <div class="dialog-head"><h2>Datensicherung</h2><button class="close" value="cancel">×</button></div>
+    <p>Deine Daten bleiben auf diesem Gerät. Sichere regelmäßig Lagerorte, Lebensmittel und Fotos in einer Backup-Datei.</p>
+    <button type="button" class="primary full" id="exportBtn">Backup erstellen</button>
+    <label class="restore-label">Backup wiederherstellen<input type="file" id="restoreInput" accept=".json,application/json"></label>
+    <p class="hint">Beim Wiederherstellen werden die vorhandenen App-Daten durch den Stand der Sicherungsdatei ersetzt.</p>
+  </form>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
