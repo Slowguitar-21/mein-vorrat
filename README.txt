@@ -27,3 +27,6 @@ Für den nächsten Ausbauschritt vorgesehen:
 
 Version 2: Bearbeiten/Löschen, Entnahme, Verschieben, MHD-Ampel und Bestandsstatistik.
 Die bestehende IndexedDB-Struktur und das Backup-Format bleiben kompatibel.
+
+
+Version 3: „Alle anzeigen“ setzt Lagerortfilter und Suche zurück. Beim Verschieben wird der Ziel-Lagerort direkt aus einer Auswahlliste gewählt. Die lokale Datenbank und das Backup-Format bleiben unverändert.

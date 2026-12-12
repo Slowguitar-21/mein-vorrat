@@ -24,3 +24,9 @@ dialog{border:0;border-radius:22px;padding:22px;width:min(92vw,440px);box-shadow
 .item-actions button{border:0;background:#eef2ec;color:var(--green);border-radius:8px;min-width:31px;height:29px;font-size:14px;font-weight:700}
 .item-actions button:last-child{color:#a52e24;background:#fbecea}
 @media(min-width:600px){.place-card-wrap{border-radius:18px;overflow:hidden}}
+
+/* Version 3 – Lagerortfilter und direkte Ortsauswahl */
+.filter-actions{display:flex;align-items:center;justify-content:space-between;margin:-4px 3px 10px;min-height:30px}
+.filter-actions span{font-size:11px;color:var(--muted)}
+.filter-actions .text-btn{padding:5px 0}
+#movePlaceSelect{font-size:16px;min-height:46px}

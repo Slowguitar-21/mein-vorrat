@@ -25,6 +25,7 @@
   <section class="all-items">
     <div class="section-head"><div><div class="eyebrow">DEIN BESTAND</div><h2>Alle Lebensmittel</h2></div><button class="text-btn" id="addItemBtn">＋ Lebensmittel</button></div>
     <input id="search" class="search" type="search" placeholder="Lebensmittel suchen …">
+    <div class="filter-actions"><span id="filterStatus">Alle Lagerorte</span><button type="button" class="text-btn" id="showAllBtn">Alle anzeigen</button></div>
     <div id="items" class="item-list"></div>
   </section>
 </main>
@@ -52,6 +53,16 @@
     <label>Mindesthaltbarkeitsdatum<input name="bestBefore" type="date"></label>
     <label>Foto auswählen<input name="photo" type="file" accept="image/*" capture="environment"></label>
     <div class="dialog-actions"><button class="secondary" value="cancel">Abbrechen</button><button class="primary" value="save">Speichern</button></div>
+  </form>
+</dialog>
+
+<dialog id="moveDialog">
+  <form method="dialog" id="moveForm">
+    <div class="dialog-head"><h2>Lebensmittel verschieben</h2><button class="close" value="cancel">×</button></div>
+    <p class="hint">Wähle den neuen Lagerort direkt aus der Liste.</p>
+    <input type="hidden" id="moveItemId">
+    <label>Neuer Lagerort<select id="movePlaceSelect" required></select></label>
+    <div class="dialog-actions"><button class="secondary" value="cancel">Abbrechen</button><button class="primary" value="save">Verschieben</button></div>
   </form>
 </dialog>
 
