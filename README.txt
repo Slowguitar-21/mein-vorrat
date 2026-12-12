@@ -30,3 +30,6 @@ Die bestehende IndexedDB-Struktur und das Backup-Format bleiben kompatibel.
 
 
 Version 3: „Alle anzeigen“ setzt Lagerortfilter und Suche zurück. Beim Verschieben wird der Ziel-Lagerort direkt aus einer Auswahlliste gewählt. Die lokale Datenbank und das Backup-Format bleiben unverändert.
+
+
+Version 4: Überarbeitete, kontrastreichere Oberfläche mit größeren Schriften, deutlich hervorgehobenen Hauptbuttons und beschrifteten Aktionen bei jedem Lebensmittel. Bestehende Datenbank und Backup-Struktur unverändert.

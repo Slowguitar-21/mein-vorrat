@@ -30,3 +30,88 @@ dialog{border:0;border-radius:22px;padding:22px;width:min(92vw,440px);box-shadow
 .filter-actions span{font-size:11px;color:var(--muted)}
 .filter-actions .text-btn{padding:5px 0}
 #movePlaceSelect{font-size:16px;min-height:46px}
+
+
+/* Version 4 – fotografischer, hochwertiger Look und besser lesbare Bedienelemente */
+:root{
+  --green:#173b32;--green2:#28594b;--cream:#f4f1e8;
+  --muted:#596b62;--line:#dfe4da;--orange:#c9783e;
+}
+body{font-size:16px;background:linear-gradient(180deg,#f7f5ee 0%,#f0eee5 100%);color:#182a22}
+.topbar{padding-top:27px;padding-bottom:20px}
+h1{font-size:30px;letter-spacing:-.7px}
+.eyebrow{font-size:11px;letter-spacing:1.45px;color:#65766d}
+.hero{
+  min-height:205px;padding:27px 23px;border-radius:26px;
+  background:linear-gradient(115deg,rgba(16,49,39,.97),rgba(40,83,65,.91)),
+    radial-gradient(ellipse at 82% 20%,#9fb58d 0%,transparent 42%);
+  box-shadow:0 12px 30px rgba(24,52,39,.16);
+}
+.hero h2{font-size:27px;line-height:1.16}
+.hero p{font-size:14px;line-height:1.55;max-width:260px}
+.pill{font-size:11px;font-weight:700}
+.hero-art{width:145px;height:145px;background:radial-gradient(circle,#ffffff28,#ffffff08 68%);filter:drop-shadow(0 8px 12px #071b1230)}
+.section-head{margin-top:31px;margin-bottom:16px;align-items:center}
+.section-head h2{font-size:22px;letter-spacing:-.3px}
+.text-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:12px 15px;border-radius:13px;background:#28594b;color:#fff;
+  font-size:14px;font-weight:800;box-shadow:0 4px 10px #173b3220;
+  min-height:44px;white-space:nowrap
+}
+.text-btn:active,.item-actions button:active{transform:scale(.97)}
+.place-grid{gap:14px}
+.place-card{border-radius:18px;box-shadow:0 7px 20px rgba(31,53,41,.10);outline:1px solid #ffffff}
+.place-photo{height:124px;background:linear-gradient(135deg,#d9e2d4,#aebfae)}
+.place-meta{padding:13px 13px 15px}
+.place-meta strong{font-size:16px;line-height:1.3}
+.place-meta small{font-size:12px;line-height:1.4;margin-top:5px}
+.place-actions{padding:7px 9px 10px;gap:7px}
+.place-actions button{font-size:12px;padding:8px 10px;border-radius:9px;background:#edf2eb;color:#244f40}
+.search{font-size:16px;padding:16px 17px;border-radius:15px;border-color:#dce2d9;box-shadow:0 3px 12px #233e2e0a}
+.search::placeholder{color:#7b8980}
+.filter-actions{margin:0 3px 12px}
+.filter-actions span{font-size:13px;font-weight:600;color:#52675b}
+.filter-actions .text-btn{background:#e2ebe1;color:#214c3b;box-shadow:none;padding:10px 14px;font-size:13px;min-height:40px}
+.item-list{gap:12px}
+.item-card{
+  gap:12px;padding:13px;border-radius:18px;align-items:center;
+  box-shadow:0 5px 17px rgba(30,52,40,.075);border:1px solid #fff
+}
+.item-photo{width:72px;height:72px;border-radius:14px;background:linear-gradient(145deg,#e9eee5,#d6e0d2);font-size:30px;box-shadow:inset 0 0 0 1px #ffffff}
+.item-info strong{font-size:16px;line-height:1.3;color:#20382c}
+.item-info small{font-size:13px;margin-top:5px;color:#617168}
+.item-qty{font-size:14px;color:#214d3c;background:#edf3eb;padding:7px 9px;border-radius:9px}
+.expiry{font-size:12px;padding:5px 8px;border-radius:8px}
+.item-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:3px}
+.item-actions button{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  min-width:0;min-height:43px;height:auto;padding:9px 8px;border-radius:11px;
+  font-size:13px;font-weight:800;letter-spacing:.05px;
+  box-shadow:0 2px 6px rgba(22,52,38,.07)
+}
+.item-actions button span{font-size:18px;line-height:1}
+.item-actions .action-take{background:#e7f0e5;color:#20583b}
+.item-actions .action-edit{background:#e9eef8;color:#31527d}
+.item-actions .action-move{background:#fff0df;color:#8a501b}
+.item-actions .action-delete{background:#fae8e5;color:#a33d32}
+.empty{font-size:15px;padding:28px 14px;border:1px dashed #d5ddd2;background:#fffefa}
+.stats-grid{gap:10px}
+.stat{padding:14px 8px;border:1px solid #fff;box-shadow:0 5px 14px #253d300b}
+.stat strong{font-size:24px}
+.stat small{font-size:12px;color:#5f7066}
+dialog{border-radius:24px;padding:24px}
+.dialog-head h2{font-size:22px}
+label{font-size:14px;color:#354b3f}
+label input,label select{font-size:16px;padding:14px;border-radius:13px}
+.primary,.secondary{font-size:15px;min-height:48px}
+.hint{font-size:13px;line-height:1.55}
+.bottom-nav{padding-top:12px}
+.bottom-nav button{font-size:23px}
+.bottom-nav small{font-size:12px}
+#toast{font-size:14px;padding:13px 18px}
+@media(max-width:390px){
+  .text-btn{font-size:12px;padding:10px 11px}
+  .item-photo{width:62px;height:62px}
+  .item-actions button{font-size:12px}
+}
