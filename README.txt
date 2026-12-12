@@ -23,3 +23,7 @@ Für den nächsten Ausbauschritt vorgesehen:
 - Foto-Kategorien und schönere Fotokarten
 - Backup-Verschlüsselung und automatische Erinnerung
 - bessere iOS-/Android-Installationshinweise
+
+
+Version 2: Bearbeiten/Löschen, Entnahme, Verschieben, MHD-Ampel und Bestandsstatistik.
+Die bestehende IndexedDB-Struktur und das Backup-Format bleiben kompatibel.

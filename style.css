@@ -8,3 +8,19 @@ main{max-width:760px;margin:auto;padding:0 18px}.hero{background:linear-gradient
 .bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(15px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:3}.bottom-nav button{border:0;background:none;color:#89928c;font-size:20px;display:grid;gap:2px;justify-items:center;min-width:65px}.bottom-nav small{font-size:10px}.bottom-nav .nav-active{color:var(--green);font-weight:700}
 dialog{border:0;border-radius:22px;padding:22px;width:min(92vw,440px);box-shadow:0 20px 70px #0003;color:#1d2b26}dialog::backdrop{background:#10231dcc;backdrop-filter:blur(3px)}.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.dialog-head h2{font-size:20px}.close{border:0;background:#f0f2ed;border-radius:50%;width:34px;height:34px;font-size:22px}label{display:grid;gap:7px;font-size:12px;font-weight:700;margin:13px 0}input,select{font:inherit}label input,label select{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px;background:white;font-size:14px;font-weight:400}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}.dialog-actions{display:flex;gap:10px;margin-top:20px}.primary,.secondary{border:0;border-radius:12px;padding:13px 16px;font-weight:700;flex:1}.primary{background:var(--green);color:white}.secondary{background:#edf0ea;color:var(--green)}.full{width:100%;margin:12px 0}.restore-label{display:block;padding:13px;background:#f0f3ed;border-radius:12px;color:var(--green);text-align:center}.restore-label input{display:block;margin-top:10px;width:100%;font-size:12px}.hint{font-size:11px;color:var(--muted);line-height:1.5}#toast{position:fixed;bottom:86px;left:50%;transform:translate(-50%,20px);background:#203d32;color:white;padding:11px 16px;border-radius:20px;font-size:12px;opacity:0;pointer-events:none;transition:.2s;z-index:5}#toast.show{opacity:1;transform:translate(-50%,0)}
 @media(min-width:600px){.place-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.place-photo{height:130px}}
+
+/* Version 2 – Bestand, Aktionen und MHD-Ampel */
+.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 4px}
+.stat{background:#fff;border-radius:14px;padding:12px 8px;text-align:center;box-shadow:0 3px 14px #253d300b}
+.stat strong{display:block;color:var(--green);font:800 21px Manrope,sans-serif}
+.stat small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.place-card-wrap{min-width:0}
+.place-actions{display:flex;justify-content:space-between;padding:5px 8px 8px;background:#fff;border-radius:0 0 14px 14px}
+.place-actions button{border:0;background:#f1f3ee;color:var(--green2);border-radius:8px;padding:6px 9px;font-size:10px;font-weight:700}
+.expiry{display:inline-block;font-size:10px;font-weight:700;margin-top:5px;padding:3px 7px;border-radius:7px}
+.expiry-red{background:#fde8e5;color:#a52e24}.expiry-orange{background:#fff0dc;color:#9a5a13}.expiry-green{background:#e5f2e7;color:#28613c}.expiry-none{background:#f0f1ed;color:#78817a}
+.item-card{flex-wrap:wrap}
+.item-actions{display:flex;gap:4px;width:100%;justify-content:flex-end}
+.item-actions button{border:0;background:#eef2ec;color:var(--green);border-radius:8px;min-width:31px;height:29px;font-size:14px;font-weight:700}
+.item-actions button:last-child{color:#a52e24;background:#fbecea}
+@media(min-width:600px){.place-card-wrap{border-radius:18px;overflow:hidden}}
