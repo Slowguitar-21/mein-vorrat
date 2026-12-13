@@ -91,9 +91,7 @@ h1{font-size:30px;letter-spacing:-.7px}
   box-shadow:0 2px 6px rgba(22,52,38,.07)
 }
 .item-actions button span{font-size:18px;line-height:1}
-.item-actions .action-take{background:#e7f0e5;color:#20583b}
 .item-actions .action-edit{background:#e9eef8;color:#31527d}
-.item-actions .action-move{background:#fff0df;color:#8a501b}
 .item-actions .action-delete{background:#fae8e5;color:#a33d32}
 .empty{font-size:15px;padding:28px 14px;border:1px dashed #d5ddd2;background:#fffefa}
 .stats-grid{gap:10px}
@@ -129,3 +127,5 @@ label input,label select{font-size:16px;padding:14px;border-radius:13px}
 .small{font-size:12px}
 [hidden]{display:none!important}
 @media(max-width:390px){.category-row{align-items:stretch;flex-direction:column}.compact{width:100%}}
+
+.category-filter-label{display:block;margin:0 3px 6px;font-size:12px;font-weight:700;color:#52675b}.category-filter{width:100%;padding:13px 15px;margin-bottom:12px;border:1px solid #dce2d9;border-radius:14px;background:#fff;color:#203d32;font:inherit;font-size:15px;min-height:48px}

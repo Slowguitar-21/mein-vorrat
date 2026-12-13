@@ -25,6 +25,8 @@
   <section class="all-items">
     <div class="section-head"><div><div class="eyebrow">DEIN BESTAND</div><h2>Alle Lebensmittel</h2></div><button class="text-btn" id="addItemBtn">＋ Lebensmittel</button></div>
     <input id="search" class="search" type="search" placeholder="Lebensmittel suchen …">
+    <label class="category-filter-label" for="categoryFilter">Nach Kategorie anzeigen</label>
+    <select id="categoryFilter" class="category-filter"><option value="">Alle Kategorien</option></select>
     <div class="filter-actions"><span id="filterStatus">Alle Lagerorte</span><button type="button" class="text-btn" id="showAllBtn">Alle anzeigen</button></div>
     <div id="items" class="item-list"></div>
   </section>
@@ -66,24 +68,14 @@
   </form>
 </dialog>
 
-<dialog id="moveDialog">
-  <form method="dialog" id="moveForm">
-    <div class="dialog-head"><h2>Lebensmittel verschieben</h2><button class="close" value="cancel">×</button></div>
-    <p class="hint">Wähle den neuen Lagerort direkt aus der Liste.</p>
-    <input type="hidden" id="moveItemId">
-    <label>Neuer Lagerort<select id="movePlaceSelect" required></select></label>
-    <div class="dialog-actions"><button class="secondary" value="cancel">Abbrechen</button><button class="primary" value="save">Verschieben</button></div>
-  </form>
-</dialog>
-
 <dialog id="backupDialog">
   <form method="dialog">
     <div class="dialog-head"><h2>Datensicherung</h2><button class="close" value="cancel">×</button></div>
-    <p>Deine Daten bleiben auf diesem Gerät. Sichere regelmäßig Lagerorte, Lebensmittel und Fotos in einer Backup-Datei.</p>
+    <p>Deine Daten bleiben auf diesem Gerät. Mit der JSON-Backup-Datei kannst du Lagerorte, Lebensmittel, Kategorien und Fotos auch auf ein anderes Gerät übertragen und dort wiederherstellen.</p>
     <button type="button" class="primary full" id="exportBtn">Backup erstellen</button>
     <button type="button" class="secondary full" id="showRestoreBtn">Backup-Datei auswählen</button>
     <label class="restore-label" id="restorePickerWrap" hidden>Backup wiederherstellen<input type="file" id="restoreInput" accept=".json,application/json"></label>
-    <p class="hint">Beim Wiederherstellen werden die vorhandenen App-Daten durch den Stand der Sicherungsdatei ersetzt.</p>
+    <p class="hint">Die Backup-Datei ist geräteunabhängig. Beim Wiederherstellen werden die vorhandenen App-Daten auf diesem Gerät durch den Stand der Sicherungsdatei ersetzt.</p>
   </form>
 </dialog>
 <div id="toast" role="status" aria-live="polite"></div>
