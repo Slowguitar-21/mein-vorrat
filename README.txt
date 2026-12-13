@@ -41,3 +41,6 @@ Version 5:
 - Backups enthalten jetzt auch Kategorien; ältere Backups ohne Kategorien bleiben importierbar.
 - Nach dem Erstellen eines Backups wird der Dateiauswahlbereich eingeklappt.
 - IndexedDB wird auf Version 2 aktualisiert; bestehende Lagerorte und Lebensmittel bleiben erhalten.
+
+
+Version 10: Vor dem Erstellen eines Backups kann der Dateiname direkt in der App eingegeben werden. Auf iPhone/iPad wird die benannte Datei anschließend über das Teilen-Menü gespeichert.
