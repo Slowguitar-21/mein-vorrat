@@ -50,9 +50,19 @@
       <label>Einheit<select name="unit"><option>Stück</option><option>Packung</option><option>Glas</option><option>Dose</option><option>g</option><option>kg</option><option>ml</option><option>Liter</option></select></label>
     </div>
     <label>Lagerort<select name="place" required id="placeSelect"></select></label>
+    <div class="category-row"><label>Kategorie<select name="categoryId" id="categorySelect"><option value="">Ohne Kategorie</option></select></label><button type="button" class="secondary compact" id="manageCategoriesBtn">Kategorien verwalten</button></div>
     <label>Mindesthaltbarkeitsdatum<input name="bestBefore" type="date"></label>
     <label>Foto auswählen<input name="photo" type="file" accept="image/*" capture="environment"></label>
     <div class="dialog-actions"><button class="secondary" value="cancel">Abbrechen</button><button class="primary" value="save">Speichern</button></div>
+  </form>
+</dialog>
+
+<dialog id="categoryDialog">
+  <form method="dialog" id="categoryForm">
+    <div class="dialog-head"><h2>Meine Kategorien</h2><button class="close" value="cancel">×</button></div>
+    <label>Neue Kategorie<input id="newCategoryName" maxlength="40" placeholder="z. B. Fleisch, Gemüse, Getränke"></label>
+    <div class="dialog-actions"><button class="secondary" value="cancel">Schließen</button><button class="primary" type="button" id="addCategoryBtn">Kategorie hinzufügen</button></div>
+    <div id="categoryList" class="category-list"></div>
   </form>
 </dialog>
 
@@ -71,7 +81,8 @@
     <div class="dialog-head"><h2>Datensicherung</h2><button class="close" value="cancel">×</button></div>
     <p>Deine Daten bleiben auf diesem Gerät. Sichere regelmäßig Lagerorte, Lebensmittel und Fotos in einer Backup-Datei.</p>
     <button type="button" class="primary full" id="exportBtn">Backup erstellen</button>
-    <label class="restore-label">Backup wiederherstellen<input type="file" id="restoreInput" accept=".json,application/json"></label>
+    <button type="button" class="secondary full" id="showRestoreBtn">Backup-Datei auswählen</button>
+    <label class="restore-label" id="restorePickerWrap" hidden>Backup wiederherstellen<input type="file" id="restoreInput" accept=".json,application/json"></label>
     <p class="hint">Beim Wiederherstellen werden die vorhandenen App-Daten durch den Stand der Sicherungsdatei ersetzt.</p>
   </form>
 </dialog>

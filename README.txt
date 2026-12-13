@@ -33,3 +33,11 @@ Version 3: „Alle anzeigen“ setzt Lagerortfilter und Suche zurück. Beim Vers
 
 
 Version 4: Überarbeitete, kontrastreichere Oberfläche mit größeren Schriften, deutlich hervorgehobenen Hauptbuttons und beschrifteten Aktionen bei jedem Lebensmittel. Bestehende Datenbank und Backup-Struktur unverändert.
+
+Version 5:
+- Die Statistik „Bald fällig / abgelaufen“ ist anklickbar und filtert die betroffenen Lebensmittel.
+- Lagerorte und Lebensmittel können über vollständige Formulare bearbeitet werden; vorhandene Fotos bleiben erhalten, wenn kein neues Foto gewählt wird.
+- Eigene Kategorien können angelegt und Lebensmitteln zugeordnet werden.
+- Backups enthalten jetzt auch Kategorien; ältere Backups ohne Kategorien bleiben importierbar.
+- Nach dem Erstellen eines Backups wird der Dateiauswahlbereich eingeklappt.
+- IndexedDB wird auf Version 2 aktualisiert; bestehende Lagerorte und Lebensmittel bleiben erhalten.
